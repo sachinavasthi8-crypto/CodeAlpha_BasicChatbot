@@ -1,6 +1,6 @@
 🤖 Basic Chatbot — Python
 
-A simple rule-based chatbot built with Python as part of my CodeAlpha Python Programming Internship.
+A simple rule-based chatbot built with Python.
 
 📌 About the Project
 
@@ -14,7 +14,6 @@ the conversation feel more natural and realistic.
 Responds to greetings like hello, hi, namaste, hey
 Can answer "how are you" in both Hindi and English
 Tells jokes on request
-Provides information about CodeAlpha
 Typing effect for realistic feel
 Handles unknown inputs with default responses
 Clean exit with bye/alvida command
@@ -46,4 +45,4 @@ random and time modules
 
 👨‍💻 Author
 
-Made with ❤️ during CodeAlpha Python Internship
+Made with ❤️ by SACHIN AVASTHI
